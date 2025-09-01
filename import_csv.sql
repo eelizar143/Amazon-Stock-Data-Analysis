@@ -1,0 +1,2 @@
+-- write your COPY statement to import a csv here
+\copy daily_stock_data (record_date, open_price, high, low, close_price, adj_close, volume) FROM 'C:/Users/ethan/DMAHW/homework06-eelizar143/Amazon.csv' DELIMITER ',' CSV HEADER;
